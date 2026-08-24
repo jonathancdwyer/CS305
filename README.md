@@ -10,7 +10,7 @@
 - The most difficult part of the vulnerability assessment was trying to figure out when vulnerabilities actually affected the application and then trying to figure out how to fix them.  
 
 # How did you increase layers of security? In the future, what would you use to assess vulnerabilities and decide which mitigation techniques to use?
-- 
+- I increased the applications security by layering secure hashing, HTTPS/TLS, certificates, and only adding the minimum code needed. In the future I would look into using tools that would allow me to prioritize mitigations needed based off both the severity and likelihood of encountering an issue.
 
 # How did you make certain the code and software application were functional and secure? After refactoring the code, how did you check to see whether you introduced new vulnerabilities?
 - 
