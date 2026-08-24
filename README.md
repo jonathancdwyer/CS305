@@ -4,7 +4,7 @@
 - Artemis Financial was a financial service company that was looking to improve the security of their application. Their primary goal was to be able to securely process and protect sensitive financial information. The requirements for the project were to indentify security vulnerabilities, improve application security, apply cryptographic techniques to ensure sensitive data was protected.
 
 # What did you do well when you found your client’s software security vulnerabilities? Why is it important to code securely? What value does software security add to a company’s overall well-being?
-- 
+- A few things that I feel I did well after reviewing the vulnerabilities was to implement secure coding practices like input validation, implementing hashing, and configuring for HTTPS/TLS. Simple things like following secure coding principles is crucial because vulnerabilities can lead to exposing sensitive information, allowing unauthorized access, and lead to trust loss by clients. 
 
 # Which part of the vulnerability assessment was challenging or helpful to you?
 - 
