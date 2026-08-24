@@ -16,7 +16,7 @@
 - I made certain that the code and application were functional and secure by testing the application before and after making any changes. This also included running the security scan and checking the vulnerabilities to see if anything new was found.
 
 # What resources, tools, or coding practices did you use that might be helpful in future assignments or tasks?
-- 
+- I used OWASP secure coding guidelings, NIST, security libraries (Java), keytool, and SSL/TLS configuration tools.
 
 # Employers sometimes ask for examples of work that you have successfully completed to show your skills, knowledge, and experience. What might you show future employers from this assignment?
 - 
