@@ -7,7 +7,7 @@
 - A few things that I feel I did well after reviewing the vulnerabilities was to implement secure coding practices like input validation, implementing hashing, and configuring for HTTPS/TLS. Simple things like following secure coding principles is crucial because vulnerabilities can lead to exposing sensitive information, allowing unauthorized access, and lead to trust loss by clients. 
 
 # Which part of the vulnerability assessment was challenging or helpful to you?
-- 
+- The most difficult part of the vulnerability assessment was trying to figure out when vulnerabilities actually affected the application and then trying to figure out how to fix them.  
 
 # How did you increase layers of security? In the future, what would you use to assess vulnerabilities and decide which mitigation techniques to use?
 - 
