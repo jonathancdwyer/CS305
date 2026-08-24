@@ -1,7 +1,7 @@
 # CS305
 
 # Briefly summarize your client, Artemis Financial, and its software requirements. Who was the client? What issue did the company want you to address?
-- 
+- Artemis Financial was a financial service company that was looking to improve the security of their application. Their primary goal was to be able to securely process and protect sensitive financial information. The requirements for the project were to indentify security vulnerabilities, improve application security, apply cryptographic techniques to ensure sensitive data was protected.
 
 # What did you do well when you found your client’s software security vulnerabilities? Why is it important to code securely? What value does software security add to a company’s overall well-being?
 - 
