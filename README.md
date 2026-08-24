@@ -13,7 +13,7 @@
 - I increased the applications security by layering secure hashing, HTTPS/TLS, certificates, and only adding the minimum code needed. In the future I would look into using tools that would allow me to prioritize mitigations needed based off both the severity and likelihood of encountering an issue.
 
 # How did you make certain the code and software application were functional and secure? After refactoring the code, how did you check to see whether you introduced new vulnerabilities?
-- 
+- I made certain that the code and application were functional and secure by testing the application before and after making any changes. This also included running the security scan and checking the vulnerabilities to see if anything new was found.
 
 # What resources, tools, or coding practices did you use that might be helpful in future assignments or tasks?
 - 
