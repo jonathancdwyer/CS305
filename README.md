@@ -19,5 +19,5 @@
 - I used OWASP secure coding guidelings, NIST, security libraries (Java), keytool, and SSL/TLS configuration tools.
 
 # Employers sometimes ask for examples of work that you have successfully completed to show your skills, knowledge, and experience. What might you show future employers from this assignment?
-- 
+- I could show them the Artemis Financial Practices for Secure Software Report. This would highlight some of the processes need when traversing software security and give them a good understanding of how I would handle similar problems moving forward. This would also highlight my skills such as vulnerability identification, implementing security controls, HTTPS/TLS configuration, and show an undertanding of cryptography.
 
